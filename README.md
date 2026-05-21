@@ -1,8 +1,8 @@
 # 🧠 Nexus Intelligence
 ### *Autonomous Multi-Agent Orchestration for Business Synthesis*
 
-[![Status](https://img.shields.io/badge/Status-Production--Ready-blueviolet?style=for-the-badge)](https://github.com/Wajiz-pk)
-[![Core](https://img.shields.io/badge/Architecture-Planner--Synthesizer-00ff00?style=for-the-badge)](https://github.com/Wajiz-pk)
+[![Status](https://img.shields.io/badge/Status-Production--Ready-blueviolet?style=for-the-badge)](https://github.com/rouviour-german)
+[![Core](https://img.shields.io/badge/Architecture-Planner--Synthesizer-00ff00?style=for-the-badge)](https://github.com/rouviour-german)
 [![License](https://img.shields.io/badge/License-MIT-white?style=for-the-badge)](LICENSE)
 
 ---
@@ -70,7 +70,7 @@ graph TD
 ### Deployment
 ```bash
 # Clone the intelligence hub
-git clone https://github.com/Wajiz-pk/Nexus-Intelligence.git
+git clone https://github.com/rouviour-german/Autonomous-Multi-Agent-Orchestration-for-Business-Synthesis
 
 # Enter the nucleus
 cd Nexus-Intelligence
@@ -106,13 +106,17 @@ Nexus is designed to be **Provider Agnostic**, supporting:
 ---
 
 ### 🏛️ Credits & Contact
-Nexus Intelligence is a vision-driven project developed by **Wajiz**.
+Nexus Intelligence is a vision-driven project developed by **rouviour-german**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-blue?style=flat-square)](https://wajiz.pk)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat-square)](https://github.com/Wajiz-pk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-blue?style=flat-square)](https://rouviour-german.pk)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat-square)](https://github.com/rouviour-german)
 
 ---
 *Built for the future of agentic work.*
+
+---
+
+---
 
 ---
 
